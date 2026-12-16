@@ -1,0 +1,2 @@
+"Estimate_ms","Welch_t","Welch_df","Welch_p","Permutation_p","Bootstrap_CI_low","Bootstrap_CI_high","Influence_min_estimate","Influence_max_p","Resamples"
+63.456013855075,2.30665341303849,108.717572914697,0.0229694849359403,0.0230195396092078,10.1484532665831,117.166068737619,55.4834937577686,0.0396582346734805,50000

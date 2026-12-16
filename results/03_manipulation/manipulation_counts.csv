@@ -1,0 +1,13 @@
+"Variable","Cyber_group","Response","Freq","Percent"
+"Toss","Included","Equal share or more (>=33%)",57,98.2758620689655
+"Toss","Excluded","Equal share or more (>=33%)",0,0
+"Toss","Included","Fewer than equal share (<33%)",1,1.72413793103448
+"Toss","Excluded","Fewer than equal share (<33%)",55,100
+"Inclusion","Included","I felt excluded",6,10.3448275862069
+"Inclusion","Excluded","I felt excluded",52,94.5454545454545
+"Inclusion","Included","I felt included",52,89.6551724137931
+"Inclusion","Excluded","I felt included",3,5.45454545454545
+"Ignored","Included","I did not feel ignored",49,84.4827586206897
+"Ignored","Excluded","I did not feel ignored",8,14.5454545454545
+"Ignored","Included","I felt ignored",9,15.5172413793103
+"Ignored","Excluded","I felt ignored",47,85.4545454545455

@@ -1,0 +1,31 @@
+"Task","Measure","BiasType","Cohens_d","CI","CI_low","CI_high","Scope","Cyber_group"
+"Personal Task","Accuracy","Self",0.225975672703236,0.95,-0.144608488568486,0.595549326945085,"Group at each association",NA
+"Personal Task","Accuracy","Friend",0.172449398502475,0.95,-0.197518179135194,0.541643840504563,"Group at each association",NA
+"Personal Task","Accuracy",NA,0.328286258192214,NA,NA,NA,"Association across groups",NA
+"Personal Task","Accuracy",NA,0.322654282615319,NA,NA,NA,"Association within each group","Included"
+"Personal Task","Accuracy",NA,0.343559000588321,NA,NA,NA,"Association within each group","Excluded"
+"Reward Task","Accuracy","High reward",0.13850638529417,0.95,-0.231138994045709,0.507529994706433,"Group at each association",NA
+"Reward Task","Accuracy","Medium reward",0.338953813559683,0.95,-0.0333629358458078,0.709766322125306,"Group at each association",NA
+"Reward Task","Accuracy",NA,0.0874325331735526,NA,NA,NA,"Association across groups",NA
+"Reward Task","Accuracy",NA,-0.0575962557588029,NA,NA,NA,"Association within each group","Included"
+"Reward Task","Accuracy",NA,0.185851169573802,NA,NA,NA,"Association within each group","Excluded"
+"Emotion Task","Accuracy","Happy",0.246316316389164,0.95,-0.124536692287115,0.616069124112096,"Group at each association",NA
+"Emotion Task","Accuracy","Sad",0.376118287639073,0.95,0.00310478984343148,0.747467874835274,"Group at each association",NA
+"Emotion Task","Accuracy",NA,0.399445169226542,NA,NA,NA,"Association across groups",NA
+"Emotion Task","Accuracy",NA,0.323103086329432,NA,NA,NA,"Association within each group","Included"
+"Emotion Task","Accuracy",NA,0.472032862007533,NA,NA,NA,"Association within each group","Excluded"
+"Personal Task","RT","Self",0.61589154878076,0.95,0.236908515553931,0.99222464817695,"Group at each association",NA
+"Personal Task","RT","Friend",0.346189426429231,0.95,-0.026258064106344,0.71710151829648,"Group at each association",NA
+"Personal Task","RT",NA,0.511233676163246,NA,NA,NA,"Association across groups",NA
+"Personal Task","RT",NA,0.669841975619693,NA,NA,NA,"Association within each group","Included"
+"Personal Task","RT",NA,0.33491085141605,NA,NA,NA,"Association within each group","Excluded"
+"Reward Task","RT","High reward",-0.0260452074835903,0.95,-0.394888319775355,0.342915196461389,"Group at each association",NA
+"Reward Task","RT","Medium reward",-0.0720654645448074,0.95,-0.440910741773979,0.297103870889947,"Group at each association",NA
+"Reward Task","RT",NA,0.374334015346147,NA,NA,NA,"Association across groups",NA
+"Reward Task","RT",NA,0.410503775137792,NA,NA,NA,"Association within each group","Included"
+"Reward Task","RT",NA,0.336386654117795,NA,NA,NA,"Association within each group","Excluded"
+"Emotion Task","RT","Happy",0.0228846951517818,0.95,-0.346064847003836,0.391731263970361,"Group at each association",NA
+"Emotion Task","RT","Sad",0.0395904522739937,0.95,-0.329421047595024,0.408423917056296,"Group at each association",NA
+"Emotion Task","RT",NA,0.717752013055757,NA,NA,NA,"Association across groups",NA
+"Emotion Task","RT",NA,0.766236247321265,NA,NA,NA,"Association within each group","Included"
+"Emotion Task","RT",NA,0.671831579427796,NA,NA,NA,"Association within each group","Excluded"
