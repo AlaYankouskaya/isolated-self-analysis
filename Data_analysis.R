@@ -1,19 +1,20 @@
 # =============================================================================
-# The Isolated Self: analyses for the revised manuscript (round 2)
+# The Isolated Self: data analysis
 #
 # Run: open this file in RStudio and click "Source" (or run
-#      Rscript Data_analysis_R2.R from this folder).
+#      Rscript Data_analysis.R from this folder).
 # Inputs (same folder as this script, no other paths are used):
 #   Self_Prior_data_cleaned.xlsx   sheet "Self_Prior_data_cleaned", 113 participants
 #   task_order_by_participant.csv  task order per participant (columns ID, pos_person, ...)
 # Outputs: folder "results" next to this script (created if missing).
 #
-# Corrections made in this version (see README_R2.txt):
-#   1. Reward accuracy prioritisation recomputed as match accuracy minus
-#      no-reward match accuracy (codes: 0 = no reward, 1 = medium reward, 2 = high reward).
-#   2. PANAS scores taken from Pos_PANAS / Neg_PANAS (the values in Table 1).
-#   3. Loneliness analysed as the total score of the three UCLA items.
-#   4. Round-2 analyses added (task order, internal consistency, Table S1).
+# Scores (see README.md):
+#   - Prioritisation = baseline association minus target association for RT (ms),
+#     and target minus baseline for match accuracy (percentage points).
+#     Baselines: Stranger (Person task), no reward (Reward task), Neutral (Emotion task).
+#     Reward codes: 0 = no reward, 1 = medium reward, 2 = high reward.
+#   - PANAS scores: Pos_PANAS / Neg_PANAS.
+#   - Loneliness: total score of the three UCLA items.
 # =============================================================================
 
 suppressPackageStartupMessages({
@@ -72,13 +73,13 @@ data <- data %>%
     Cyber_group = factor(if_else(Cyber == 1, "Included", "Excluded"),
                          levels = c("Included", "Excluded")),
     g = if_else(Cyber_group == "Excluded", 0.5, -0.5),   # effect code: Included -0.5, Excluded +0.5
-    # Correction 1: reward accuracy prioritisation (match trials, no-reward baseline)
+    # Reward accuracy prioritisation (match trials, no-reward baseline)
     Bias_ACC_R_High = TR_Ma2_Acc - TR_Ma0_Acc,
     Bias_ACC_R_Med  = TR_Ma1_Acc - TR_Ma0_Acc,
-    # Correction 2: PANAS scores as reported in Table 1
+    # PANAS scores as reported in Table 1
     Positive_Affect_z = as.numeric(scale(Pos_PANAS)),
     Negative_Affect_z = as.numeric(scale(Neg_PANAS)),
-    # Correction 3: total loneliness (sum of the three items, range 3-9), mean-centred
+    # Total loneliness (sum of the three items, range 3-9), mean-centred
     UCLA_total   = as.numeric(UCLA),
     UCLA_total_c = UCLA_total - mean(UCLA_total)
   )
@@ -298,7 +299,7 @@ cross_ctr <- as_tibble(as.data.frame(summary(contrast(cells, list(
   mutate(p_Holm = p.adjust(p.value, "holm"))
 save_csv(cross_ctr, "05_robustness", "cross_domain_contrasts")
 
-# Round 2 (Reviewer 2, Comment 1): participants who completed the Person task first
+# Participants who completed the Person task first
 welch_row <- function(x, grp, label) {
   a <- x[grp == "Included"]; b <- x[grp == "Excluded"]; tt <- t.test(a, b)
   sp <- sqrt(((length(a) - 1) * var(a) + (length(b) - 1) * var(b)) / (length(a) + length(b) - 2))
@@ -314,8 +315,8 @@ save_csv(bind_rows(
   welch_row(first$TS_MaF_RT * 1000, first$Cyber_group, "Friend RT, first position"),
   welch_row(first$TS_MaU_RT * 1000, first$Cyber_group, "Stranger RT, first position"),
   welch_row((data$TS_MaF_RT - data$TS_MaSelf_RT) * 1000, data$Cyber_group, "Friend RT minus Self RT, full sample")
-), "05_robustness", "R2_person_task_first_position")
-save_csv(count(data, Cyber_group, pos_person, name = "N"), "05_robustness", "R2_person_task_position_by_group")
+), "05_robustness", "person_task_first_position")
+save_csv(count(data, Cyber_group, pos_person, name = "N"), "05_robustness", "person_task_position_by_group")
 
 # =============================================================================
 # 8. Associations with post-task affect and loneliness: Person task (Results)
