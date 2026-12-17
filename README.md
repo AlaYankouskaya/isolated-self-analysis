@@ -9,6 +9,7 @@ Data and R code for the manuscript "The Isolated Self: How Brief Social Exclusio
 | `Data_analysis.R` | Complete analysis: reproduces all statistics, tables and figures reported in the manuscript and the Supplementary Materials |
 | `Self_Prior_data_cleaned.xlsx` | Participant-level data (sheet `Self_Prior_data_cleaned`, N = 113) |
 | `task_order_by_participant.csv` | Task order for each participant |
+| `README_R2.md` | Changes to the analyses, tables and figures since the initial submission |
 | `results/` | Output of `Data_analysis.R` (tables as CSV, figures as PNG/PDF, R session information) |
 
 ## How to run
